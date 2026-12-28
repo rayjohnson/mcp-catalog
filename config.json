@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schemaVersion": "1",
-    "lastSubredditReviewDate": "2026-11-23T13:44:48.580496+00:00",
+    "lastSubredditReviewDate": "2026-12-28T12:34:14.827776+00:00",
     "nextSubredditReviewDate": null
   },
   "subreddits": [
@@ -9,8 +9,8 @@
     "MCPservers",
     "LocalLLM",
     "AIAgents",
-    "OpenSourceAI",
     "Claude",
-    "LangChain"
+    "LangChain",
+    "OpenSourceAI"
   ]
 }
